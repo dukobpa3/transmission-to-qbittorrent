@@ -54,7 +54,8 @@ def get_transmission():
     )
 
     # Check if login is successful.
-    print(f"Connected to Transmission {client.server_version}, {client.protocol_version}.")
+    session = client.get_session()
+    print(f"Connected to Transmission {session.version}.")
 
     return client
 
@@ -115,5 +116,5 @@ def fix_renamed():
 
 
 if __name__ == "__main__":
-    # main()
-    fix_renamed()
+    main()
+    # fix_renamed()
